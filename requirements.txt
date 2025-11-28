@@ -1,0 +1,4 @@
+opencv-python==4.8.1.78
+numpy
+Pillow
+# tensorflow  # Optional - uncomment if you can install it successfully
